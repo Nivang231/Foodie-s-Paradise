@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🍴 Foodie's Paradise</title>
+    <link rel="icon" type="image/x-icon" href="https://cdn-icons-png.flaticon.com/512/575/575577.png">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: rgb(245, 172, 172);
+            animation: ex 1s ease-in-out;
+        }
+
+        @keyframes ex {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        header {
+            background-color: #ff5a5f;
+            color: white;
+            text-align: center;
+            animation: slide 0.8s ease-in-out;
+        }
+
+        @keyframes slide {
+            from {
+                transform: translate(-100%);
+            }
+
+            to {
+                transform: translate(0);
+                opacity: 1;
+            }
+        }
+
+        .search {
+            text-align: center;
+            margin: 20px;
+            animation: search 0.8s ease-out 0.2s forwards;
+        }
+
+        @keyframes search {
+            from {
+                transform: translate(20px);
+            }
+
+            to {
+                transform: translate(0);
+                opacity: 1;
+            }
+        }
+
+        .search input {
+            padding: 10px;
+            width: 100%;
+            max-width: 400px;
+            border-radius: 5px;
+        }
+
+        .list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: white;
+            width: 300px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 0 10px black;
+            text-align: center;
+            transform: translate(30px);
+            animation: card 0.6s ease-out forwards;
+        }
+
+        .card:nth-child(1) {
+            animation-delay: 0.3s;
+        }
+
+        .card:nth-child(2) {
+            animation-delay: 0.5s;
+        }
+
+        .card:nth-child(3) {
+            animation-delay: 0.7s;
+        }
+
+        @keyframes card {
+            to {
+                opacity: 1;
+                transform: translate(0);
+            }
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #eee;
+            animation: 1s ease-in-out;
+            width: 100%;
+        }
+
+        img:hover {
+            transform: scale(1.05);
+        }
+
+       .slide {
+    display: flex;
+    white-space: nowrap;
+    overflow: hidden;       /* keeps it neat */
+    height: 80px;           /* adjust as you like */
+    animation: scroll 20s linear infinite; /* slow + smooth */
+    position: relative;     /* changed from absolute */
+}
+
+        .slide span {
+            font-size: 60px;
+            font-weight: bold;
+            color: rgb(220, 106, 106);
+            margin-right: 50px;
+
+        }
+
+       @keyframes scroll {
+    from {
+        transform: translateX(100%);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+
+        nav {
+            background-color: rgb(248, 150, 111);
+            box-shadow: 0 2px 3px 0px black;
+            text-align: center;
+            padding: 16px;
+            position: sticky;
+
+        }
+
+        nav a {
+            margin: 0 20px;
+            color: black;
+            font-weight: bold;
+
+
+        }
+
+        nav a:hover {
+            border: 0.5px solid brown;
+            color: bisque;
+        }
+
+        .rev {
+            background: linear-gradient(135deg, #ffe0e0, #fff7d1);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 2px 8px 0px rgba(0, 0, 0, 0.3);
+            margin: 40px;
+        }
+
+        .about-title {
+            font-size: 40px;
+            font-weight: bold;
+            text-align: center;
+            color: #b80000;
+            text-decoration: underline;
+        }
+
+        .about-text {
+            font-size: 20px;
+            line-height: 1.8;
+            color: #222;
+            text-align: center;
+            font-style: italic;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>🍴 Foodie's Paradise</h1>
+        <p>Discover the best foor & drinks in your city</p>
+    </header>
+    <nav>
+        <a href="#Items">Food Items</a>
+        <a href="#Address">Address</a>
+        <a href="#About">About Us</a>
+        <a href="#Order">Order Now</a>
+    </nav>
+
+    <div class="slide">
+        <span>🍴 Foodie's Paradise</span>
+        <span>🍴 Foodie's Paradise</span>
+        <span>🍴 Foodie's Paradise</span>
+        <span>🍴 Foodie's Paradise</span>
+        <span>🍴 Foodie's Paradise</span>
+        <span>🍴 Foodie's Paradise</span>
+        <span>🍴 Foodie's Paradise</span>
+        <span>🍴 Foodie's Paradise</span>
+        <span>🍴 Foodie's Paradise</span>
+        <span>🍴 Foodie's Paradise</span>
+        <span>🍴 Foodie's Paradise</span>
+    </div>
+
+
+    <section class="search">
+        <input type="text" placeholder="Search for restaurants, cuisines....">
+    </section>
+
+    <section class="list">
+        <div class="card">
+            <a target="_blank"
+                href="https://media-cdn.tripadvisor.com/media/photo-s/18/93/85/eb/italian-indian-chinese.jpg">
+                <img src="https://media-cdn.tripadvisor.com/media/photo-s/18/93/85/eb/italian-indian-chinese.jpg"></a>
+            <h2>The Spice Hub</h2>
+            <p>North Indian, Chinese</p>
+            <p>4.2⭐ | 400/- for two</p>
+        </div>
+        <div class="card" id="Items">
+            <a target="_blank"
+                href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYSF_HIlfd1eG2kF-IHcfOeZ48gcQZayttjQ&s">
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYSF_HIlfd1eG2kF-IHcfOeZ48gcQZayttjQ&s"></a>
+            <h2>Pizza Place</h2>
+            <p>Italian, Fast Food</p>
+            <p>4.4⭐ | 600/- for two</p>
+        </div>
+        <div class="card">
+            <a target="_blank"
+                href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpSkKP8LgqK1IPs87-PyJcveeRF0Wet-xgyw&s">
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpSkKP8LgqK1IPs87-PyJcveeRF0Wet-xgyw&s"></a>
+            <h2>Burger Launge</h2>
+            <p>American, Snacks</p>
+            <p>4.0⭐ | 300/- for two</p>
+        </div>
+        <div class="card">
+            <a target="_blank" href="https://i.pinimg.com/736x/85/02/a8/8502a87064a2415a37d585c670f144e1.jpg">
+                <img src="https://i.pinimg.com/736x/85/02/a8/8502a87064a2415a37d585c670f144e1.jpg"></a>
+            <h2>Special Shushi</h2>
+            <p>Japan, Dish</p>
+            <p>4.3⭐ | 200/- for two</p>
+        </div>
+        <div class="card">
+            <a target="_blank"
+                href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXLPbWTyewts-aH0O4n4uH0KuyO0Ddvs4bLQ&s">
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXLPbWTyewts-aH0O4n4uH0KuyO0Ddvs4bLQ&s"></a>
+            <h2>Super Croissant</h2>
+            <p>From France</p>
+            <p>4.5⭐ | 250/- for two</p>
+        </div>
+        <div class="card">
+            <a target="_blank"
+                href="https://www.sharmispassions.com/wp-content/uploads/2018/01/24667375487_23713b179f_o.jpg">
+                <img src="https://www.sharmispassions.com/wp-content/uploads/2018/01/24667375487_23713b179f_o.jpg"></a>
+            <h2>Aloo Curry and More Indian Taste </h2>
+            <p>Traditional From India</p>
+            <p>4.9⭐ | 400/- for two</p>
+        </div>
+        <div class="card">
+            <a target="_blank"
+                href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfCvA31WoNU1ihUcJYRjr6_a_OyOHVdh-0_g&s">
+                <img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfCvA31WoNU1ihUcJYRjr6_a_OyOHVdh-0_g&s"></a>
+            <h2>Indian Dessert</h2>
+            <p>Traditional From India</p>
+            <p>4.8⭐ | 100/- for two</p>
+        </div>
+        <div class="card">
+            <a target="_blank" href="https://thecakeday.in/cdn/shop/products/82.png?v=1680192068&width=1445">
+                <img src="https://thecakeday.in/cdn/shop/products/82.png?v=1680192068&width=1445"></a>
+            <h2>Cake</h2>
+            <p>For Bithday's and parties</p>
+            <p>4.7⭐ | 1200/- for two</p>
+        </div>
+
+        <section class="rev" id="About">
+            <p><b>Name:</b> Priya Sharma</p>
+            <p><b>Date:</b> may 8, 2025</p>
+            <p><b>Rating:</b> ⭐⭐⭐⭐(4/5)</p>
+            <p><b>Review:</b> I recently ordered the <mark>"Chicken Briyani, Paneer Butter Masal"
+                    and Garlic Naan from 'Zomato'.</mark> The briyani was favourable and had a good balance of spices.
+                thought it could've been a bit spicer for
+                my taste. The paneer was soft and the gravy was rich and creamy-absolutely delicioue! The garlic naan
+                was fresh and aromatic, thought
+                one piece was slightly uncookes. Overall, I'am very satisfied with the food quality and taste. Will
+                definitrly order again!
+            </p>
+
+            <h5 style="font-size: 40px;"><u>More About Us:-</u></h5>
+            <h6 style="font-size: 30px; color: rgb(248, 47, 7); font-style: oblique;">Welcome to 🍴 Foodie's Paradise -
+                your go-to-place for mouth-watering Indiancuisine.<br> From aromatic biryanies to creamy curries
+                and fresh tandoori breads, we serve dishes made with authentic flavours and high-quality
+                ingredients.<br> Perfect for a cozy dinner or a
+                quick bite, we promose a satisfying experience with every order. Order now and taste the tradition.
+            </h6>
+            <button id="Order"
+                style="margin-left: 5%; background-color: antiquewhite; color: black; text-align: center; border-radius: 5px; font-size: 30px; margin-bottom: 2%; "
+                type="button" onclick=ordernow()>Order Now</button>
+        </section>
+
+        <section>
+            <h2 id="Address">Location:</h2>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d113579.79425690723!2d77.89761126800725!3d27.176150424511768!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39740d857c2f41d9%3A0x784aef38a9523b42!2sAgra%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1756486747475!5m2!1sen!2sin"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+
+        <footer>
+            <p>&copy; 2025 🍴 Foodie's Paradise.| Made By Nivang Goyal😎</p>
+        </footer>
+    </section>
+    <script>
+        function ordernow() {
+            alert("Order Completed!");
+            alert("Thanku for your Order!");
+
+        }
+    </script>
+</body>
+
+</html>
